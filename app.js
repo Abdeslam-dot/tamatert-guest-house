@@ -8,16 +8,16 @@ let L = 'en';
 
 /* Rooms: names, sizes and prices as published by the guesthouse, December 2026 */
 const R = [
- {id:'imran', n:'Imran', c:'#EF9142', p:45, m:18, en:'Blue tablecloth, orange walls and the whole valley from the balcony.', fr:'Nappe bleue, murs orange et toute la vallée depuis le balcon.', f:['balcony','bath']},
- {id:'tamatert', n:'Tamatert', c:'#D98A9C', p:45, m:20, cap:3, en:'Pink walls, an arched window and room for three.', fr:'Murs roses, fenêtre en arc et place pour trois.', f:['b3']},
- {id:'toubkal', n:'Toubkal', c:'#CFA691', p:45, m:12, cap:4, en:'Four blue beds, and a window that looks towards the mountain it is named after.', fr:'Quatre lits bleus et une fenêtre tournée vers la montagne dont elle porte le nom.', f:['b4']},
- {id:'imane', n:'Imane', c:'#F0A65C', p:42, m:16, cap:2, en:'A balcony for two, with morning light on the rug.', fr:'Un balcon pour deux et la lumière du matin sur le tapis.', f:['balcony','bath']},
- {id:'outos', n:'Outos', c:'#E5B58A', p:42, m:20, cap:3, en:'For three, or a couple with children, with a glass door to the balcony.', fr:'Pour trois, ou un couple avec enfants, avec une porte vitrée sur le balcon.', f:['balcony','bath']},
- {id:'taferkka', n:'Taferkka', c:'#A3BCC0', p:30, one:25, m:8, cap:2, en:'Small and quiet, with pale blue walls and a red bed.', fr:'Petite et calme, murs bleu pâle et lit rouge.', f:['bd']},
- {id:'assawal', n:'Assawal', c:'#9DBB9B', p:30, one:25, m:8, cap:2, nopic:1, en:'A small room for one or two, facing Assawal.', fr:'Une petite chambre pour une ou deux personnes, face à Assawal.', f:[]},
- {id:'ilyas', n:'Ilyas', c:'#E3AFA4', p:30, cap:2, en:'Two single beds, a carved lantern and a red kilim.', fr:'Deux lits simples, une lanterne ciselée et un kilim rouge.', f:['b2']},
- {id:'targa', n:'Targa', c:'#F3C08E', p:15, whole:45, m:15, cap:3, en:'A small dorm with striped blankets and its own bathroom.', fr:'Un petit dortoir aux couvertures rayées, avec sa salle de bain.', f:['b3k','bath']},
- {id:'aitsouka', n:'Aït Souka', c:'#E58A9B', p:15, whole:75, m:25, cap:5, en:'The big dorm for a group of walkers, with its own shower room.', fr:'Le grand dortoir pour un groupe de marcheurs, avec sa salle d’eau.', f:['b5','bath']}
+ {id:'imran', n:'Imran', c:'#FBE6D0', p:45, m:18, en:'Blue tablecloth, orange walls and the whole valley from the balcony.', fr:'Nappe bleue, murs orange et toute la vallée depuis le balcon.', f:['balcony','bath']},
+ {id:'tamatert', n:'Tamatert', c:'#F8DEE1', p:45, m:20, cap:3, en:'Pink walls, an arched window and room for three.', fr:'Murs roses, fenêtre en arc et place pour trois.', f:['b3']},
+ {id:'toubkal', n:'Toubkal', c:'#EFE3DC', p:45, m:12, cap:4, en:'Four blue beds, and a window that looks towards the mountain it is named after.', fr:'Quatre lits bleus et une fenêtre tournée vers la montagne dont elle porte le nom.', f:['b4']},
+ {id:'imane', n:'Imane', c:'#FDEBCB', p:42, m:16, cap:2, en:'A balcony for two, with morning light on the rug.', fr:'Un balcon pour deux et la lumière du matin sur le tapis.', f:['balcony','bath']},
+ {id:'outos', n:'Outos', c:'#F3E8D8', p:42, m:20, cap:3, en:'For three, or a couple with children, with a glass door to the balcony.', fr:'Pour trois, ou un couple avec enfants, avec une porte vitrée sur le balcon.', f:['balcony','bath']},
+ {id:'taferkka', n:'Taferkka', c:'#D5E7EC', p:30, one:25, m:8, cap:2, en:'Small and quiet, with pale blue walls and a red bed.', fr:'Petite et calme, murs bleu pâle et lit rouge.', f:['bd']},
+ {id:'assawal', n:'Assawal', c:'#DFECDD', p:30, one:25, m:8, cap:2, nopic:1, en:'A small room for one or two, facing Assawal.', fr:'Une petite chambre pour une ou deux personnes, face à Assawal.', f:[]},
+ {id:'ilyas', n:'Ilyas', c:'#F9E1DA', p:30, cap:2, en:'Two single beds, a carved lantern and a red kilim.', fr:'Deux lits simples, une lanterne ciselée et un kilim rouge.', f:['b2']},
+ {id:'targa', n:'Targa', c:'#FFF0D6', p:15, whole:45, m:15, cap:3, en:'A small dorm with striped blankets and its own bathroom.', fr:'Un petit dortoir aux couvertures rayées, avec sa salle de bain.', f:['b3k','bath']},
+ {id:'aitsouka', n:'Aït Souka', c:'#E4E4F2', p:15, whole:75, m:25, cap:5, en:'The big dorm for a group of walkers, with its own shower room.', fr:'Le grand dortoir pour un groupe de marcheurs, avec sa salle d’eau.', f:['b5','bath']}
 ];
 const T = {
  en:{balcony:'Balcony',bath:'Private bathroom',b2:'Two single beds',b3:'Three beds',b3k:'Three beds, one of them a bunk',b4:'Four beds',b5:'Five single beds',bd:'Double bed',
